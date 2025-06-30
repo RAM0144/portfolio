@@ -1,7 +1,7 @@
 
 function Contact() {
   return (
-    <div className="container mt-2">
+    <div className="container mt-2 p-4 rounded shadow-sm bg-light">
       <h2>Contact Me</h2>
       <div className="mt-4">
         <p>
