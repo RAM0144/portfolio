@@ -14,6 +14,7 @@ function Contact() {
         </p>
         <p>Github link  : <a href="https://github.com/RAM0144/" target="_blank" rel="noopener noreferrer">Github</a></p>
         <p>LinkedIn  : <a href="https://www.linkedin.com/in/ram-kumar-0378102bb/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+        <p>Resume : <a href="https://drive.google.com/file/d/1C_rbUEx24fBxztXWddjcsi2D8v-KlBUs/view?usp=drive_link">Resume</a></p>
       </div>
     </div>
   );
