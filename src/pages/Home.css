@@ -1,0 +1,25 @@
+.profile-img {
+  max-height: 400px;
+  width: auto;
+  object-fit: cover;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Lift up */
+.profile-img:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.3);
+}
+
+/* Slight tilt */
+.profile-img:hover {
+  transform: scale(1.05) rotate(2deg);
+}
+
+/* Grayscale to color */
+.profile-img {
+  filter: grayscale(100%);
+}
+.profile-img:hover {
+  filter: grayscale(0%);
+}

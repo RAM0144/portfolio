@@ -3,18 +3,16 @@ function Projects() {
     <div className="container">
       <div className="card">
         <div className="card-body">
-          <h5 className="card-title">WeddingWise - Event Management App</h5>
+          <h5 className="card-title">Job Board App</h5>
           <p className="card-text">
-            A full-stack wedding event management platform built with the MERN stack, offering event and vendor creation, booking options,
-            and booking details. The app uses JWT for secure user authentication, with token verification
-            for accessing event, vendor, and booking features, ensuring a seamless and secure experience.</p>
-          <a href="https://github.com/RAM0144/event-management-application-fe" className="btn btn-outline-primary me-2" target="_blank" rel="noopener noreferrer">
-            Frontend
+            A full-stack Job Board platform built with Next.js, NextAuth, Prisma, PostgreSQL, and Tailwind CSS.
+            The platform allows job seekers to browse and apply for jobs while enabling administrators to manage job postings, applications, and hiring workflows.
+            </p>
+          <a href="https://github.com/RAM0144/nextjs-job-board" className="btn btn-outline-primary me-2" target="_blank" rel="noopener noreferrer">
+            Source code
           </a>
-          <a href="https://github.com/RAM0144/event-management-application-be" className="btn btn-outline-secondary me-2" target="_blank" rel="noopener noreferrer">
-            Backend
-          </a>
-          <a href="https://vermillion-treacle-1b3b48.netlify.app/" className="btn btn-outline-success" target="_blank" rel="noopener noreferrer">
+          
+          <a href="https://nextjs-job-board-mu.vercel.app/" className="btn btn-outline-success" target="_blank" rel="noopener noreferrer">
             Live Demo
           </a>
         </div>
